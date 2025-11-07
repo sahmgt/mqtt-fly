@@ -1,0 +1,9 @@
+app = "mqtt-forwarder"
+primary_region = "fra"
+
+[[services]]
+  internal_port = 1883
+  protocol = "tcp"
+
+  [[services.ports]]
+    port = 1883
